@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "sheetlock2d-vc3d-proof",
+    "title": "SheetLock-2D v0.1.0: ATLAS XY Cross-Section, 225-vox Multi-Cube Corridor, PHercParis4 Round-Trip & Caught Failure (PHerc0483A)",
+    "category": "sheetlock2d",
+    "png_file": "sheetlock2d-vc3d-proof.png",
+    "width": 2264,
+    "height": 2297,
+    "png_bytes": 310519,
+    "sha256_png": "d9866acb48b80a5a7dcc1a901e216eb6a11b42c4110fc72352798a1984a62a2a",
+    "firewall_status": "NON-RESERVED / G13-COMPLIANT"
+  },
+  {
+    "slug": "sheetlock2d-111-vs-foldbridge",
+    "title": "SheetLock-2D vs Compiled C++20 FoldBridge & WSM Decoder Across 111 Patches / 28 Scrolls (Wins + Honest Worst Cases)",
+    "category": "sheetlock2d",
+    "png_file": "sheetlock2d-111-vs-foldbridge.png",
+    "width": 2520,
+    "height": 1190,
+    "png_bytes": 260223,
+    "sha256_png": "874def61c8464fcb4cc65fb4c862527e0365db023eec55be16a71eaf92f72977",
+    "firewall_status": "NON-RESERVED / G13-COMPLIANT"
+  },
+  {
+    "slug": "sheetlock2d-unseen-3scrolls",
+    "title": "100% Unseen Non-ATLAS 7.91 um Scrolls (PHerc0332, PHerc1667, PHercParis4) VC3D Bridging Visual Proof",
+    "category": "sheetlock2d",
+    "png_file": "sheetlock2d-unseen-3scrolls.png",
+    "width": 2380,
+    "height": 1960,
+    "png_bytes": 304642,
+    "sha256_png": "2ac3d564c1346a7288c9cf30171d88313947c9b10a46d9a8001921eb0aff7e11",
+    "firewall_status": "NON-RESERVED / G13-COMPLIANT"
+  },
+  {
+    "slug": "atlas15k-xy-recto-surfaces",
+    "title": "Live S3 OME-Zarr CT & ATLAS-15k Recto Surfaces (Firewall-Safe Geometry Baseline)",
+    "category": "sheetlock2d",
+    "png_file": "atlas15k-xy-recto-surfaces.png",
+    "width": 1950,
+    "height": 1300,
+    "png_bytes": 1497445,
+    "sha256_png": "30bee50674eb12d1affc410432686489171ded9ecd6b20756e91d3e19ffc4fbe",
+    "firewall_status": "NON-RESERVED / G13-COMPLIANT"
+  },
+  {
+    "slug": "rectocube3d-pherc0841-true-aspect",
+    "title": "RectoCube-3D True-Aspect 1:1 Benchmark on PHerc0841 seg1: Human Ink Labels vs Mesh Oracle vs External 3D U-Net vs ZERO-Mesh RectoCube-3D & Flipped-Polarity Null",
+    "category": "rectocube3d",
+    "png_file": "rectocube3d-pherc0841-true-aspect.png",
+    "width": 2085,
+    "height": 9566,
+    "png_bytes": 3703226,
+    "sha256_png": "f8c6e2f6def70a63d3bdef6fad7bec9f61b1c4689ea3e152c4523d4bfe6174f3",
+    "firewall_status": "NON-RESERVED / G13-COMPLIANT"
+  },
+  {
+    "slug": "rectocube3d-pherc0343-true-aspect",
+    "title": "RectoCube-3D True-Aspect 1:1 Multi-Line Greek Benchmark on PHerc0343 w047 (r=+0.869 exact / +0.909 m2p2 ZERO Mesh vs External 3D U-Net r=+0.078)",
+    "category": "rectocube3d",
+    "png_file": "rectocube3d-pherc0343-true-aspect.png",
+    "width": 2085,
+    "height": 4883,
+    "png_bytes": 2249263,
+    "sha256_png": "ec1912f036e9a8de041687bf87e345a8137c4d68c5d299cfcc2183c65b380129",
+    "firewall_status": "NON-RESERVED / G13-COMPLIANT"
+  },
+  {
+    "slug": "rectocube3d-pherc0211-lower-true-aspect",
+    "title": "RectoCube-3D True-Aspect 1:1 Benchmark on PHerc0211 Lower-2/3 (Non-Reserved) with Official Umbilicus & Zero Cross-Wrap Bleed",
+    "category": "rectocube3d",
+    "png_file": "rectocube3d-pherc0211-lower-true-aspect.png",
+    "width": 2085,
+    "height": 4883,
+    "png_bytes": 2145412,
+    "sha256_png": "3ac43afc294c23de05a73c9de90bf9373e9c11b1cdf26054cf72f6664e0b688c",
+    "firewall_status": "NON-RESERVED / G13-COMPLIANT"
+  },
+  {
+    "slug": "rectocube3d-subcube-pherc0841-preview",
+    "title": "v0.2 Research Preview: Coherence-Gated 2x2x2 Octant Sub-Cube Peeling on PHerc0841 seg1 (o=0 AP 0.571 -> 0.676, 92.9% of Mesh Oracle)",
+    "category": "preview",
+    "png_file": "rectocube3d-subcube-pherc0841-preview.png",
+    "width": 2985,
+    "height": 708,
+    "png_bytes": 762539,
+    "sha256_png": "c22b9193be3ca1d5499bd9ca21dca67020648151c9f20fd5469629983b46ddd5",
+    "firewall_status": "NON-RESERVED / G13-COMPLIANT"
+  },
+  {
+    "slug": "rectocube3d-subcube-pherc0211-preview",
+    "title": "v0.2 Research Preview: Coherence-Gated Octant Sub-Cube Peeling on PHerc0211 Crease (o=0 r=0.631 -> 0.755, gating 1/26 cubes)",
+    "category": "preview",
+    "png_file": "rectocube3d-subcube-pherc0211-preview.png",
+    "width": 2985,
+    "height": 691,
+    "png_bytes": 529485,
+    "sha256_png": "a9ae1f0f2e9c930888ec99d31c23c096ecc6beda2ba0a0645cca2c8a1295af69",
+    "firewall_status": "NON-RESERVED / G13-COMPLIANT"
+  },
+  {
+    "slug": "rectocube3d-pherc0343-hero10-panorama",
+    "title": "RectoCube-3D 6.64 x 15.48 mm Multi-Line Greek Panorama on PHerc0343 w047 with ZERO Segmentation & Frozen-Polarity Verso Null Control",
+    "category": "rectocube3d",
+    "png_file": "rectocube3d-pherc0343-hero10-panorama.png",
+    "width": 1958,
+    "height": 2259,
+    "png_bytes": 1310440,
+    "sha256_png": "45cbf6d5d94b57302ef728a3eb8f0bb82cf70b57c0227099bf702321217893d1",
+    "firewall_status": "NON-RESERVED / G13-COMPLIANT"
+  }
+]

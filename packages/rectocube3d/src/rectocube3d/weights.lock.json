@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "models": {
+    "surface_m7_nnunet": {
+      "repo_id": "scrollprize/surface_m7_nnunet",
+      "revision": "cd83ccf7e1d58b70bd9074a9a7e158cd2c894f20",
+      "license": "apache-2.0",
+      "files": {
+        "plans.json": {
+          "size": 10751,
+          "sha256": "5358b6973982815b727384d8ed3d6ef86db047c07ff00d85f8ae390f07c49fbc",
+          "git_blob_oid": "a6d8348ab109beb0f0b35418e63cac011adbe146"
+        },
+        "fold_0/checkpoint_best.pth": {
+          "size": 820473701,
+          "sha256": "17465b77591b794638e671f1a9f79c4cf1e79821f302e6fc235e3725e5da7d7e"
+        }
+      }
+    },
+    "reader_v4": {
+      "repo_id": "domenicor046/reader-v4",
+      "revision": "56c942feb458384fc0c7848934f67f3c6d393aaf",
+      "license": "mit",
+      "files": {
+        "reader-v4.pth": {
+          "size": 138383307,
+          "sha256": "d3bf96b910916d0a9653aaaf11d6033cbc17b3db32c0130a56084917fab8fecb"
+        }
+      }
+    },
+    "reader_v3": {
+      "repo_id": "domenicor046/reader-v3",
+      "revision": "aee1d64bced4eb35546348f3d276b9e2a0b99c46",
+      "license": "mit",
+      "files": {
+        "reader-v3.pth": {
+          "size": 138379659,
+          "sha256": "ea405417450abd8ace1b8ff79ebce3adb646c5e48ab95da46844d77efe984d8a"
+        }
+      }
+    }
+  }
+}

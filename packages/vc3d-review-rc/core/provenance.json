@@ -1,0 +1,45 @@
+{
+  "byte_copies": {
+    "flow.py": "orientation/flow.py",
+    "solver.py": "solver.py",
+    "volume.py": "volume.py"
+  },
+  "core_sha256": {
+    "__init__.py": "af0a2ec6994b82192ac573b7d697392b1c069c59c42decb5c9fced58a6acbc46",
+    "baseline.py": "91a29c7aad4ce0dbf5c3f3675c881d1d6b7d8013684924a8514960ea76844f69",
+    "flow.py": "076b3b587de6172fd152aed5802f98f560d59e80d2483c0e587d3daa7cf1720b",
+    "solver.py": "5bfdb13f20c3d6e365ad0532a7c1025d02ac8295d95cf1188e5a47db9b4da365",
+    "volume.py": "b6727469fc56bc7cdcf76d863242bb92c70205c0b5e260505dc15101fbf6c561"
+  },
+  "extracted_definitions": {
+    "orientation/candidate.py": [
+      "STEPS",
+      "extend",
+      "curves",
+      "transverse"
+    ],
+    "propose.py": [
+      "ROW",
+      "COL",
+      "KEEP",
+      "STATUS",
+      "write_json",
+      "digest",
+      "checked_array",
+      "validate",
+      "cross_gate",
+      "local_xyz",
+      "estimate",
+      "world",
+      "export_tifxyz",
+      "load_inputs"
+    ]
+  },
+  "upstream_sha256": {
+    "orientation/candidate.py": "50754dd2712e59072c0dfb398475601031b20d94b14a96923570dc27ded8f0c7",
+    "orientation/flow.py": "076b3b587de6172fd152aed5802f98f560d59e80d2483c0e587d3daa7cf1720b",
+    "propose.py": "bd0f21ce12ff48d78f720929b5b95580ea5367b8ae67ab8b9c2500bb4ec7bfe6",
+    "solver.py": "5bfdb13f20c3d6e365ad0532a7c1025d02ac8295d95cf1188e5a47db9b4da365",
+    "volume.py": "b6727469fc56bc7cdcf76d863242bb92c70205c0b5e260505dc15101fbf6c561"
+  }
+}

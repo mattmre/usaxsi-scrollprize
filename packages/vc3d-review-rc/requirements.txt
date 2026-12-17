@@ -1,0 +1,7 @@
+# Versions used for testing
+numpy==2.4.5
+scipy==1.16.3
+pillow==12.0.0
+tifffile==2026.3.3
+# Only for Blosc-compressed Zarr volumes
+numcodecs==0.15.1

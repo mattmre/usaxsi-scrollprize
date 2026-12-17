@@ -1,0 +1,24 @@
+name: Package tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify SheetLock files
+        working-directory: packages/sheetlock2d
+        run: sha256sum -c SHA256SUMS
+      - name: Install packages with CPU PyTorch
+        run: |
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install "./packages/sheetlock2d[dev]" ./packages/rectocube3d -r packages/vc3d-review-rc/requirements.txt
+      - run: python -m pytest packages/sheetlock2d/tests
+      - run: python -m pytest packages/rectocube3d/tests
+      - run: python formal/drift-bounds-lean4/test_bounds.py
+      - run: python packages/vc3d-review-rc/selftest.py "$RUNNER_TEMP/vc3d-test"

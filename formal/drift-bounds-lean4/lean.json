@@ -1,0 +1,38 @@
+{
+  "compiler": "47b9262e530b0063b908f3676fe622da518d2193a7cf0da488a9cc3db623e61c",
+  "manifest": "2eaf7c22ec8cb7a5f2f4592a7007aee72b338360645f2b70735864e6b8373bd2",
+  "modules": [
+    {
+      "axioms": [
+        "'Drift.compatible_of_fit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.below_fits' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.neg_fit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.above_fits' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.fits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.below_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.le_above' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.drop_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.lowest_exact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.highest_exact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.minimax' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.retain_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.omission_values' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.feasible_omission' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Drift.one_bad_pin' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "exit": 0,
+      "name": "Drift",
+      "sha256": "0b7230daa54f4782f3287cd161f90d5176275169a40335be7e22571aabe5a59d"
+    },
+    {
+      "axioms": [
+        "'Detector.metric' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Detector.one_plane' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "exit": 0,
+      "name": "Detector",
+      "sha256": "5bd98ff0691e5d51dcb97a20c6a06645601d4e81f317794237ce5c7c49e2ffb5"
+    }
+  ]
+}

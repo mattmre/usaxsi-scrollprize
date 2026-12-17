@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+*.zarr/
+*.tif
+*.nrrd
+*.pt
+*.pth
+*.ckpt
+.DS_Store
+Thumbs.db
+
+# Local data and replay outputs
+.env
+.env.*
+*.tiff
+*.tifxyz/
+*.safetensors
+packages/sheetlock2d/villa/
+packages/sheetlock2d/out_replay_demo/
+.lake/
+*.olean

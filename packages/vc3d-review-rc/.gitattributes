@@ -1,0 +1,3 @@
+# Core hashes cover the original bytes, including line endings.
+core/*.py text eol=lf
+core/flow.py -text whitespace=cr-at-eol

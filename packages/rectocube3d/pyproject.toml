@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rectocube3d"
+version = "0.1.0rc2"
+description = "Crop-local (<=2.5 mm), umbilicus-aware 3D sheet-rectification & single-sheet ink detection engine for Herculaneum micro-CT scrolls (ZERO global segmentation)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "torch>=2.2",
+    "numcodecs>=0.12,<0.16",
+    "zarr>=2.16,<3",
+    "Pillow>=10.0",
+    "huggingface-hub>=0.23",
+    "tifffile>=2024.2",
+    "dynamic-network-architectures>=0.3",
+]
+
+[project.scripts]
+rectocube3d = "rectocube3d.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rectocube3d = ["weights.lock.json"]

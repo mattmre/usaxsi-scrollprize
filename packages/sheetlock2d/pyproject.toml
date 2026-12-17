@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sheetlock2d"
+version = "0.1.0"
+description = "Boundary-pinned sub-voxel 2D topological bridger & safety certificate for Herculaneum scroll tifxyz segments"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "torch>=2.2",
+    "tifffile>=2023.9",
+    "imagecodecs>=2023.9",
+    "numcodecs>=0.12",
+    "huggingface-hub>=0.23",
+    "Pillow>=10.0",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pyarrow>=14.0"]
+
+[project.scripts]
+sheetlock2d = "sheetlock2d.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"

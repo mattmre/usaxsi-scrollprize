@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use sheetlock2d, rectocube3d, the Lean 4 drift bounds, or benchmark receipts from this repository, please cite USAXSI and the upstream Vesuvius Challenge / EduceLab-Scrolls authors."
+title: "USAXSI Vesuvius Challenge Open-Source Suite: SheetLock-2D, RectoCube-3D, and Lean 4 Drift Bounds"
+type: software
+authors:
+  - name: "USA Nexus Super Intelligence (USAXSI / XSI)"
+    website: "https://usaxsi.com/scrollprize/"
+repository-code: "https://github.com/mattmre/usaxsi-scrollprize"
+url: "https://usaxsi.com/scrollprize/"
+license: MIT
+date-released: 2026-12-17
+keywords:
+  - vesuvius-challenge
+  - herculaneum-papyri
+  - virtual-unwrapping
+  - volume-cartographer
+  - 3d-ink-detection
+  - lean4
+  - micro-ct

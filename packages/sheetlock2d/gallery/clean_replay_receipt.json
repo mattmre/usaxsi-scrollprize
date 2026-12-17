@@ -1,0 +1,148 @@
+{
+  "provenance": {
+    "utc_timestamp": "2026-12-15T03:00:09Z",
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pinned_upstream": {
+      "villa": {
+        "repo": "https://github.com/ScrollPrize/villa.git",
+        "commit": "e1fc3e4328d60b4e46c02f604e4ad1378db816dd"
+      },
+      "foldbridge": {
+        "repo": "https://github.com/ScrollPrize/villa.git",
+        "commit": "400ed8b72d6e7c418981f3f0d6b523ce5d193724",
+        "header_path": "volume-cartographer/core/include/vc/core/util/FoldBridgeCore.hpp",
+        "header_sha256": "8b96b64a26a7d818bcd38ace9c873723b5bdda0088a25fd27c75ee8426885330"
+      },
+      "atlas_15k": {
+        "hf_repo": "Qualzz20/ATLAS-15k",
+        "revision": "fabd0c5496d5584a5f4c5783ee60d471198e182f"
+      },
+      "winding_surface_model": {
+        "hf_repo": "scrollprize/winding_surface_model",
+        "revision": "dcd02fe36a8dcc9bdda35c8b0b70106681e73992",
+        "filename": "atlas_joint_192_v4_step9000.pt",
+        "sha256": "812916b7b79d3755b71c7185bc6e80f5b454dcc01baed17cad4da55a0db8afb9"
+      }
+    },
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA L4",
+    "frozen_config_sha256": "5e7dc4c829a4cb0336312fa8303c49275523fe7d955f3bd6e6eb0788ca2f0c97",
+    "elapsed_sec": 87.65
+  },
+  "case_a_clean_atlas": {
+    "id": "PHerc0358-x01752-y02341-z04042",
+    "scroll": "PHerc0358",
+    "mae_sl": 0.2408,
+    "mae_dec_unp": 0.2133,
+    "mae_lin": 5.0576,
+    "seam_sl": 0.0,
+    "seam_dec_unp": 0.8099,
+    "risk_single": 0.2389,
+    "accepted": true
+  },
+  "case_b_multicube_corridor": {
+    "id": "PHerc0358-x01752-y02341-z04042",
+    "scroll": "PHerc0358",
+    "span_vox": 225.23,
+    "mae_multicube": 0.3023,
+    "mae_linear": 12.7902,
+    "seam_multicube": 0.0
+  },
+  "case_c_honest_failure": {
+    "id": "PHerc0483A-x01561-y03662-z03905",
+    "scroll": "PHerc0483A",
+    "mae_sl": 1.4858,
+    "max_err_sl": 10.6089,
+    "risk_single": 2.6766,
+    "accepted_at_tau85": false
+  },
+  "case_d_paris4_vc3d_cli": {
+    "repair_holes_report": {
+      "total_holes_repaired": 1,
+      "total_cells_filled": 25,
+      "max_seam_error_vox": 0.0,
+      "holes": [
+        {
+          "bbox_rc": [
+            263,
+            269,
+            743,
+            749
+          ],
+          "filled_cells": 25,
+          "seam_error_vox": 0.0
+        }
+      ],
+      "input": "paris4_carved_hole.tifxyz",
+      "output": "paris4_holes_repaired.tifxyz"
+    },
+    "bridge_tifxyz_report": {
+      "provenance": {
+        "utc_timestamp": "2026-12-15T03:00:02Z",
+        "python": "3.13.18",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "pinned_upstream": {
+          "villa": {
+            "repo": "https://github.com/ScrollPrize/villa.git",
+            "commit": "e1fc3e4328d60b4e46c02f604e4ad1378db816dd"
+          },
+          "foldbridge": {
+            "repo": "https://github.com/ScrollPrize/villa.git",
+            "commit": "400ed8b72d6e7c418981f3f0d6b523ce5d193724",
+            "header_path": "volume-cartographer/core/include/vc/core/util/FoldBridgeCore.hpp",
+            "header_sha256": "8b96b64a26a7d818bcd38ace9c873723b5bdda0088a25fd27c75ee8426885330"
+          },
+          "atlas_15k": {
+            "hf_repo": "Qualzz20/ATLAS-15k",
+            "revision": "fabd0c5496d5584a5f4c5783ee60d471198e182f"
+          },
+          "winding_surface_model": {
+            "hf_repo": "scrollprize/winding_surface_model",
+            "revision": "dcd02fe36a8dcc9bdda35c8b0b70106681e73992",
+            "filename": "atlas_joint_192_v4_step9000.pt",
+            "sha256": "812916b7b79d3755b71c7185bc6e80f5b454dcc01baed17cad4da55a0db8afb9"
+          }
+        },
+        "torch": "2.14.1+cu130",
+        "cuda_available": true,
+        "gpu_name": "NVIDIA L4",
+        "frozen_config_sha256": "5e7dc4c829a4cb0336312fa8303c49275523fe7d955f3bd6e6eb0788ca2f0c97"
+      },
+      "input": "paris4_input.tifxyz",
+      "output": "paris4_bridged.tifxyz",
+      "scroll": "PHercParis4",
+      "voxel_um": 7.91,
+      "roi_r0_r1_c0_c1": [
+        263,
+        269,
+        743,
+        749
+      ],
+      "seam_error_vox": 0.0,
+      "bridge": {
+        "mode": "decoder_pinned",
+        "span_vox": 116.13,
+        "risk_score": 1.6743,
+        "graph_dec_disagree_p90": 1.6743,
+        "abstain_above": null,
+        "accepted": true,
+        "dw_left_vox": -2.909,
+        "dw_right_vox": -2.851
+      }
+    },
+    "mae_decoder_pinned_dense": 2.6728,
+    "ct_physics_gt": {
+      "snr_sheet": 0.7852,
+      "air_cut": 0.1548,
+      "fiber_aniso": 0.341
+    },
+    "ct_physics_sheetlock": {
+      "snr_sheet": 0.112,
+      "air_cut": 0.1478,
+      "fiber_aniso": 0.2997
+    }
+  },
+  "gallery_png": "sheetlock2d_vc3d_visual_proof_gallery.png"
+}
