@@ -16,7 +16,7 @@ The Lean proofs and `vc3d-review-rc` are supporting material.
 | **`sheetlock2d` v0.1.0** | 99-patch ATLAS benchmark with frozen settings; 52-patch test on three unseen scrolls; synthetic replay with receipt; 18 unit tests | Install on a clean machine by someone else; open results in the VC3D desktop app and record it; publish per-patch benchmark outputs; make wide gaps respect `--abstain-above` | Dec 22 |
 | **`rectocube3d` v0.1.0rc2** | Runs on the open `PHerc0211` volume; compared with `ink_3d_dino_guided` on 158 cubes; interrupted runs resume exactly; 10 unit tests | Explicit volume origin for cutouts; a reserved-region check or warning; one manifest covering all benchmark outputs | Dec 24 |
 | **Use by others** | Contributing guide written | Public release, then feedback from segmenters. **No outside use yet** | Dec 18–30 |
-| **Licenses and provenance** | MIT applied across all USAXSI packages; upstream revisions pinned in [`THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md) | Ask about the undeclared `winding_surface_model` license; link check; confirm green CI run on GitHub | Dec 28–30 |
+| **Licenses and provenance** | MIT applied across all USAXSI packages; upstream revisions pinned in [`THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md); automated package tests passing | Ask about the undeclared `winding_surface_model` license; final link check | Dec 28–30 |
 
 ## Commitments
 
