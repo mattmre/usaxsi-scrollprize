@@ -1,4 +1,4 @@
-# Negative Controls and Retired Ideas (December 11–17, 2026)
+# Negative Controls and Retired Ideas (December 11–18, 2026)
 
 What we tried and dropped, with the measurement that decided it. The raw outputs are not in this repository.
 
@@ -21,3 +21,6 @@ What we tried and dropped, with the measurement that decided it. The raw outputs
 | Dec 17 | **Raw CT interior slopes & damped ridge bridging** | Guide gap repairs from interior X-ray cues | Raw CT slopes dropped to 29/52 passes (2.150 vox); damped ridge dropped to 39/52 with 4 losses; moving internal air pocket mimicked 1.90 vox false sheet motion | Retired |
 | Dec 17 | **Grid-aligned knots & uniform edge weights** (surface repair) | Zero-regression upgrade over linear / Coons | Reached 48/52 (1.369 vox) on unseen patches and 96/102 (0.988 vox) on four-edge holes, eliminating midpoint's 27.68-vox spike, but still lost 1 linear pass (7.88 → 8.61 vox) | Held under zero-regression rule |
 | Dec 17 | **Quadratic curve fitting for decoy rejection** (synthetic physics) | Reject decoy layers cleanly | Cut errors on quadratic paths (109 avg vs. 505 tangent) but backfired on sinusoidal (802) and cubic (761) curves and missed 455–463 of 512 genuine kinks | Retired; keep local second-difference as comparator |
+| Dec 18 | **Bounded phase interpolation under noise** (synthetic & exposed `PHercParis4`) | Outperform linear interpolation | Won 16/16 clean synthetic comparisons, then lost 16/16 to plain linear once 0.04 SD noise was added; on withheld real center layers, linear (2.233 MAE) also beat bounded (2.280) and adaptive (2.234) | Keep linear default |
+| Dec 18 | **White-noise proxies & short-feature filters on real papyrus texture** | Detect weak short defects reliably | Exposed `PHercParis4` residuals lock across adjacent layers at 0.954–0.965 correlation; rectangular filters caught 2,000/2,000 rectangles at 0.5 correlation but collapsed to 3/2,000 on equal-peak triangles at 0.8 | Retired; reject white-noise proxy |
+| Dec 18 | **Duplicate-parent counting & selective-exclusion filtering** (statistical audit) | Increase apparent sample count or clean up ties | Counting 8 copies of one parent as independent inflated a 5% false-positive rate to 37.7% (386/1,024); selectively dropping 10/10/10% from losing runs inflated false positives from 0.58% to 87.86% | Banned; require pre-logged independent parents |

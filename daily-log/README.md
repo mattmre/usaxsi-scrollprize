@@ -4,7 +4,8 @@ Dated notes on what we tried, what worked and what failed. Unless an entry links
 
 | Date | Entry | Main results |
 |---|---|---|
-| 2026-12-17 | [Reproducibility check and repository preparation](2026-12-17_reproducibility-check-and-repository-preparation.md) | `rectocube3d` benchmark numbers repeated; two possible improvements tested and not adopted |
+| 2026-12-18 | [Engineering contracts, real-surface halo limits and statistical power](2026-12-18_engineering-contracts-and-reference-limits.md) | 4,992/4,992 exact float32 byte parity; 89-px halo = 0 diffs across 327,680 real pixels; 0.954–0.965 adjacent-depth correlation; clean-to-noisy linear reversal; 67–273 independent parents required |
+| 2026-12-17 | [Reproducibility check and repository preparation](2026-12-17_reproducibility-check-and-repository-preparation.md) | `rectocube3d` benchmark numbers repeated; four afternoon discovery cycles, flat-ink baseline audit & green CI |
 | 2026-12-16 | [How far neighbouring sheets help tracing](2026-12-16_multi-sheet-tracing-limits.md) | Known neighbours cut forecast error by 34.6%, but a half-degree bearing error cancels the gain |
 | 2026-12-15 | [`rectocube3d` v0.1.0rc2 and pre-release review](2026-12-15_rectocube3d-and-pre-release-review.md) | AP 0.612 vs 0.272 for `ink_3d_dino_guided` on `PHerc0841 seg1`; cutout-origin problem found |
 | 2026-12-14 | [`sheetlock2d` v0.1.0, wide gaps and a wrap-jump warning](2026-12-14_sheetlock2d-and-multicube-corridors.md) | 0.420 vox vs 0.492 (pinned official decoder) and 1.887 (`FoldBridgeCore`) on ATLAS; no gain over linear on 52 patches at 7.91 µm |
