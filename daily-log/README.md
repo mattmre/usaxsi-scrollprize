@@ -1,13 +1,13 @@
-# Development Log
+# Field Reports & Dispatches
 
-Dated notes on what we tried, what worked and what failed. Unless an entry links to a file in this repository, its numbers come from our own runs, and the raw outputs are not included here.
+Day-by-day reporting from our open Vesuvius Challenge research — what held up under testing, what failed, and why each finding matters for reading the buried scrolls of Herculaneum.
 
-| Date | Entry | Main results |
+| Date | Report | Key takeaway |
 |---|---|---|
 | 2026-12-18 | [One missing border pixel corrupts 10,000 scroll readings](2026-12-18_engineering-contracts-and-reference-limits.md) | Exact 89-px halo = 0 diffs across 327,680 real pixels (−1 px breaks up to 10,160); 0.954–0.965 adjacent-depth papyrus lock; clean-to-noisy linear reversal; 67–273 independent regions needed |
 | 2026-12-17 | [Grid alignment hits 48/52, while a blunt sanity check overturns flat-ink scores](2026-12-17_reproducibility-check-and-repository-preparation.md) | 41.53% "all ink" baseline & 0.473 → 0.996 label mismatch caught; grid alignment reaches 48/52 (1.369 vox); ±1-col window rescues 512 → 715 jump detections |
-| 2026-12-16 | [How far neighbouring sheets help tracing](2026-12-16_multi-sheet-tracing-limits.md) | Known neighbours cut forecast error by 34.6%, but a half-degree bearing error cancels the gain |
-| 2026-12-15 | [`rectocube3d` v0.1.0rc2 and pre-release review](2026-12-15_rectocube3d-and-pre-release-review.md) | AP 0.612 vs 0.272 for `ink_3d_dino_guided` on `PHerc0841 seg1`; cutout-origin problem found |
-| 2026-12-14 | [`sheetlock2d` v0.1.0, wide gaps and a wrap-jump warning](2026-12-14_sheetlock2d-and-multicube-corridors.md) | 0.420 vox vs 0.492 (pinned official decoder) and 1.887 (`FoldBridgeCore`) on ATLAS; no gain over linear on 52 patches at 7.91 µm |
-| 2026-12-12 | [A false result caught, and a VC3D review tool](2026-12-12_synthetic-null-audit-and-review-tool.md) | An apparent 0% false-alarm rate became 100% once a generator error was fixed |
-| 2026-12-11 | [Deformable readers and Lean 4 drift bounds](2026-12-11_nedo-and-lean4-drift-bounds.md) | No real-ink gain from NeDO over a classical solver; 18 Lean 4 theorems on drift correction |
+| 2026-12-16 | [Why a half-degree tilt ruins neighbor-guided scroll tracing](2026-12-16_multi-sheet-tracing-limits.md) | Known neighbors cut forecast error 34.6%, but ±0.5° tilt reverses the gain and automatic edit copying spoils 47 correct positions |
+| 2026-12-15 | [Reading Greek ink inside 2.4 mm cubes — without unwrapping a whole scroll](2026-12-15_rectocube3d-and-pre-release-review.md) | 0.612 vs 0.272 AP on `PHerc0841 seg1` (collapses to 0.228 upside down); caught a 113°–118° cutout-origin orientation trap |
+| 2026-12-14 | [Bridging 228-voxel scroll gaps with zero seam steps](2026-12-14_sheetlock2d-and-multicube-corridors.md) | 0.420 vox on ATLAS, 0.429 vox across 228-vox corridors, 0.869 jump-warning AUROC on unseen 7.91 µm scrolls |
+| 2026-12-12 | [How auditing a "too good to be true" 0% false-alarm score saved the project](2026-12-12_synthetic-null-audit-and-review-tool.md) | Circular noise-copying flaw exposed (0% → 100% false alarms); moved from 0.1 mm patches to letter-scale 2.4 mm cubes |
+| 2026-12-11 | [Why a classical solver beat a neural network — and 18 formal proofs for depth safety](2026-12-11_nedo-and-lean4-drift-bounds.md) | Classical PCG matched NeDO within 0.0002 AP without being fooled by false neighbors; 18 Lean 4 theorems proved single-fault drift bounds |

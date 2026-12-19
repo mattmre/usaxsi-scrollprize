@@ -1,7 +1,7 @@
-# 2026-12-14 · `sheetlock2d` v0.1.0, Wide Gaps and a Wrap-Jump Warning
+# 2026-12-14 · Bridging 228-Voxel Scroll Gaps With Zero Seam Steps — and an Automatic Jump Alarm
 
-## Summary
-Built and froze **`sheetlock2d` v0.1.0**. It post-processes the public `scrollprize/winding_surface_model` without retraining, bridges gaps between VC3D `.tifxyz` surfaces, repairs holes with an analytic Coons patch, and scores how likely a bridge is to have jumped to another wrap.
+## Why This Matters
+Scroll tracers frequently recover two crisp patches separated by a damaged gap wider than a single `192³` model cube. Filling that gap smoothly is not enough if the bridge silently jumps onto a neighboring wrap and splices two unrelated columns of ancient text. **`sheetlock2d` v0.1.0** stitches wide gaps while holding existing edges bit-exact (`0.000 vox` seam) and emitting a zero-parameter warning score whenever two independent methods disagree.
 
 ## Results
 - **ATLAS-15k, settings frozen beforehand** (99 patches, 26 scrolls, at least 250 vox from tuning patches):

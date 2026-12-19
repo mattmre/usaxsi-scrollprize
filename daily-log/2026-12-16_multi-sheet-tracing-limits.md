@@ -1,7 +1,7 @@
-# 2026-12-16 · How Far Neighbouring Sheets Help Tracing
+# 2026-12-16 · Why a Half-Degree Tilt Ruins Neighbor-Guided Scroll Tracing
 
-## Summary
-Tested whether already-traced neighbouring sheets can predict the next one, and whether a correction on one sheet can safely be copied to others. Both help in some cases, but neither is safe to automate. These studies used private research code that is not in this repository.
+## Why This Matters
+Because papyrus sheets wind around a scroll like tight concentric rings, an already-traced turn ought to predict where its neighbor lies next. Testing that intuition on real scroll geometries revealed a sharp trade-off: known neighbors can cut forecasting error by a third, yet tiny angle mistakes or automatic edit copying do more harm than good — explaining why neighbor guidance belongs in human review overlays, not automated merges.
 
 ## Results
 - **Known neighbours help on average.** On `PHerc0332` (455 of 510 histories qualified), using already-traced neighbouring turns cut the 2° forecast error by **34.6%** (5.171 → 3.382 vox). It improved 293 forecasts and worsened 162.

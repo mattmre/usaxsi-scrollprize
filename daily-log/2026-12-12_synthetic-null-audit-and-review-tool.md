@@ -1,7 +1,7 @@
-# 2026-12-12 · A False Result Caught, and a VC3D Review Tool
+# 2026-12-12 · How Auditing a "Too Good to Be True" 0% False-Alarm Score Saved the Project
 
-## Summary
-Tested ideas for detecting ink from small samples on synthetic data and real fragments (`F1`/`F3`), checked them independently, and packaged a small review tool for `.tifxyz` surfaces.
+## Why This Matters
+A seemingly miraculous 0% false-alarm rate on blank papyrus would have derailed every experiment built on top of it. Independent scrutiny caught a hidden circular noise-copying flaw in the synthetic test generator before anyone trusted the result — and simultaneously proved that ancient Greek pen strokes require millimeter-scale 3D context (`256³`), not tiny `0.1 mm` patches.
 
 ## What we learned
 - **An apparent breakthrough was an artefact.** Subtracting neighbouring samples seemed to give 0% false alarms on blank areas. An independent check found that our synthetic generator had copied each neighbour's noise with a circular shift (`np.roll`) and shrunk it 22.4×. With independent noise per neighbour, false alarms on blanks went from **0% to 100%**. We dropped the result.

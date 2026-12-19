@@ -1,7 +1,7 @@
-# 2026-12-11 · Deformable Readers (NeDO vs PCG) & 18 Lean 4 Drift-Bound Theorems
+# 2026-12-11 · Why a Classical Solver Beat a Neural Network — and 18 Formal Proofs for Depth Safety
 
-## Summary
-Tested pretrained Neural Deformable Optimizer (`zhojyu/nedo`, 113,574-parameter gradient update network) against classical Preconditioned Conjugate Gradient (PCG) on inverse two-sheet papyrus deformation and exposed EduceLab fragments F1/F3, and formalized exact pointwise drift-correction bounds in **Lean 4**.
+## Why This Matters
+When unrolling charred papyrus, a newer neural model is not automatically safer than decades-old physics math. Testing a pretrained neural deformable optimizer (`zhojyu/nedo`, 113,574 parameters) against classical Preconditioned Conjugate Gradient (PCG) on real Herculaneum fragments showed complexity added virtually no accuracy while making the trace easy to fool — whereas 18 machine-checked **Lean 4** proofs established exactly when a depth correction can be mathematically guaranteed within a single scan slice.
 
 ## Verified Receipts
 - **18 Lean 4 theorems (no `sorry`):** [`formal/drift-bounds-lean4/Drift.lean`](../formal/drift-bounds-lean4/Drift.lean) (`16` theorems) and [`Detector.lean`](../formal/drift-bounds-lean4/Detector.lean) (`2` theorems) prove that under Lipschitz common drift and up to one faulty reference pin, a one-plane guarantee holds **if and only if** the feasible envelope spans at most two planes.

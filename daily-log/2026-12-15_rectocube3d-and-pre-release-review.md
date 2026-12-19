@@ -1,7 +1,7 @@
-# 2026-12-15 · `rectocube3d` v0.1.0rc2 and Pre-Release Review
+# 2026-12-15 · Reading Greek Ink Inside 2.4 mm Cubes — Without Unwrapping a Whole Scroll
 
-## Summary
-Packaged **`rectocube3d` v0.1.0rc2**, a 3D ink detection command-line tool that works on one `256³` crop (≤ 2.5 mm) at a time. It uses `surface_m7_nnunet` to find sheets, flattens them locally, and runs the public `reader-v4` and `reader-v3` ink models. It needs no reference mesh at inference and streams OME-Zarr in bounded memory.
+## Why This Matters
+Tracing an entire crushed Herculaneum scroll before looking for a single word can take weeks of painstaking manual work. **`rectocube3d` v0.1.0rc2** tests whether faint carbon ink can be scouted directly inside small `256³` (`≤ 2.5 mm`) X-ray cubes — finding local sheets with `surface_m7_nnunet`, flattening them in place, reading strokes with `reader-v4` and `reader-v3`, and proving real signal by collapsing to chance when deliberately flipped to the back face.
 
 ## Results (158 shared `256³` cubes, no failed chunks)
 "Mesh reference" means the same ink readers run on a published reference mesh. It measures sheet recovery, not ink truth. `m2p2` takes the maximum over ±2 voxels of depth.
