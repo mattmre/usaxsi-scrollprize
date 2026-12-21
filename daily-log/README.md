@@ -4,6 +4,7 @@ Day-by-day reporting from our open Vesuvius Challenge research — what held up 
 
 | Date | Report | Key takeaway |
 |---|---|---|
+| 2026-12-20 | [The line that moved with the grid](2026-12-20_the-line-that-moved-with-the-grid.md) | Moving the processing grid moved a seam on two strips. Smoothing it also closed more real gaps. |
 | 2026-12-19 | [The danger of filling in the blanks](2026-12-19_the-danger-of-filling-in-the-blanks.md) | Smoothing improved ink ranking but filled more gaps between strokes on Fragment 1. |
 | 2026-12-18 | [One missing border pixel changes thousands of processed values](2026-12-18_engineering-contracts-and-reference-limits.md) | Real `PHercParis4` 89-px halo = 0 diffs (88-px composed: 3,152; pooling −1 px: 10,160) & 0.954–0.965 layer lock; separate synthetic reference & 67–273 parent power limits |
 | 2026-12-17 | [Grid alignment hits 48/52, while a blunt sanity check overturns flat-ink scores](2026-12-17_reproducibility-check-and-repository-preparation.md) | 41.53% "all ink" baseline & 0.473 → 0.996 label mismatch caught; grid alignment reaches 48/52 (1.369 vox); ±1-col window rescues 512 → 715 jump detections |
