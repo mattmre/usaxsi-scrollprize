@@ -4,6 +4,7 @@ Day-by-day reporting from our open Vesuvius Challenge research — what held up 
 
 | Date | Report | Key takeaway |
 |---|---|---|
+| 2026-12-21 | [The eleven gaps we should have left alone](2026-12-21_the-eleven-gaps-we-should-have-left-alone.md) | Straight lines followed 88 of 90 narrow crossings, then joined all 11 disconnected pairs in a wider test. |
 | 2026-12-20 | [The line that moved with the grid](2026-12-20_the-line-that-moved-with-the-grid.md) | Moving the processing grid moved a seam on two strips. Smoothing it also closed more real gaps. |
 | 2026-12-19 | [The danger of filling in the blanks](2026-12-19_the-danger-of-filling-in-the-blanks.md) | Smoothing improved ink ranking but filled more gaps between strokes on Fragment 1. |
 | 2026-12-18 | [One missing border pixel changes thousands of processed values](2026-12-18_engineering-contracts-and-reference-limits.md) | Real `PHercParis4` 89-px halo = 0 diffs (88-px composed: 3,152; pooling −1 px: 10,160) & 0.954–0.965 layer lock; separate synthetic reference & 67–273 parent power limits |
