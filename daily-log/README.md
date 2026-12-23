@@ -4,6 +4,7 @@ Day-by-day reporting from our open Vesuvius Challenge research — what held up 
 
 | Date | Report | Key takeaway |
 |---|---|---|
+| 2026-12-23 | [Seventeen views, twice the depth](2026-12-23_seventeen-views-twice-the-depth.md) | Spreading 17 slices over twice the depth improved ink ranking on all four pieces. Extra training helped on three and hurt on the fourth. |
 | 2026-12-21 | [The eleven gaps we should have left alone](2026-12-21_the-eleven-gaps-we-should-have-left-alone.md) | Straight lines followed 88 of 90 narrow crossings, then joined all 11 disconnected pairs in a wider test. |
 | 2026-12-20 | [The line that moved with the grid](2026-12-20_the-line-that-moved-with-the-grid.md) | Moving the processing grid moved a seam on two strips. Smoothing it also closed more real gaps. |
 | 2026-12-19 | [The danger of filling in the blanks](2026-12-19_the-danger-of-filling-in-the-blanks.md) | Smoothing improved ink ranking but filled more gaps between strokes on Fragment 1. |
