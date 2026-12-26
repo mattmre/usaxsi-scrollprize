@@ -4,6 +4,7 @@ Day-by-day reporting from our open Vesuvius Challenge research — what held up 
 
 | Date | Report | Key takeaway |
 |---|---|---|
+| 2026-12-25 | [Half a sheet away](2026-12-25_half-a-sheet-away.md) | Stopping at half the 84 µm wrap gap (5.20 µm steps) passed untouched PHerc0139 confirmation (+15.4 pts, −76% FPR, −0.35 pt bleed); closed fine-tuning & cap88 peeling; held 0.988-AUC stitching pending controls. |
 | 2026-12-24 | [Seeing through the page](2026-12-24_seeing-through-the-page.md) | Fragment fine-tuning failed on PHerc0841; wider spans passed real 7.91 µm scans and ±26 µm wobble, then exposed neighbor bleed-through inside PHerc0139. |
 | 2026-12-23 | [Seventeen views, twice the depth](2026-12-23_seventeen-views-twice-the-depth.md) | Spreading 17 slices over twice the depth improved ink ranking on all four pieces. Extra training helped on three and hurt on the fourth. |
 | 2026-12-21 | [The eleven gaps we should have left alone](2026-12-21_the-eleven-gaps-we-should-have-left-alone.md) | Straight lines followed 88 of 90 narrow crossings, then joined all 11 disconnected pairs in a wider test. |
