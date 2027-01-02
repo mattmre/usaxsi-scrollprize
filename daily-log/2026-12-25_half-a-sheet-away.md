@@ -4,17 +4,19 @@
 **Illustrated story:** [Day 14 — Half a sheet away](https://usaxsi.com/scrollprize/story/#day-14)
 **Previous report:** [December 24 — Seeing through the page](2026-12-24_seeing-through-the-page.md)
 
+> **January 1 clarification** · We used a fixed shift of 84.3 micrometers in the scan. We did not verify that the shift landed on the next sheet at every point. The average change met our limit, but that does not establish zero bleed-through. The two test areas were set aside for this comparison and may have been familiar to the readers during training. [See the section and controls](2027-01-01_which-layer-holds-the-ink.md).
+
 ## Plain-English summary
 
-Yesterday our widest X-ray span saw straight through a rolled papyrus page into the sheet behind. Today we stopped halfway across the 84-micrometer gap — capturing 89% of the ink gain on untouched wraps with zero bleed-through, closing two last dead ends, uncovering mirror-image geometry on Fragment 1, and sweeping 204,544 simulated safety checks.
+Yesterday our widest X-ray span saw straight through a rolled papyrus page into the sheet behind. Today we stopped halfway across the 84-micrometer gap — capturing 89% of the ink gain on test wraps with an average change below our limit at a fixed offset, closing two last dead ends, uncovering mirror-image geometry on Fragment 1, and sweeping 204,544 simulated safety checks.
 
 ## Track 1 — Rolled-scroll depth-span breakthrough & 16-lane operating playbook
 
 1. **Spacing-bounded depth sweep (`dz* = 5.20 µm`) — PASS (frozen out-of-sample confirmation on `PHerc0139`):**
-   - Yesterday's middle span (`s2`, `6.48 µm` depth steps, `±51.8 µm` reach) gained `+17.3` AP points on untouched wraps `w041` (`85.6% → 96.5%`) and `w044` (`73.4% → 97.1%`), but averaged `+2.72` pts neighbor bleed at `+84.3 µm` — exceeding our pre-registered `+2.00` pt ceiling (mechanical **FAIL**).
+   - Yesterday's middle span (`s2`, `6.48 µm` depth steps, `±51.8 µm` reach) gained `+17.3` AP points on test wraps `w041` (`85.6% → 96.5%`) and `w044` (`73.4% → 97.1%`), but averaged `+2.72` pts neighbor bleed at `+84.3 µm` — exceeding our pre-registered `+2.00` pt ceiling (mechanical **FAIL**).
    - Sweeping intermediate depth steps (`4.50`, `5.20`, `6.48 µm`) at native lateral pitch (`9.362 µm/px`) selected **`dz* = 5.20 µm`** (`±41.6 µm`, `49.3%` of the `84.3 µm` sheet gap, `42.7 µm` clearance) on development wraps `w035`, `w039`, `w040` (`+17.0` pts dev AP, `+0.92` pts dev bleed).
-   - **Frozen test on untouched `w041` & `w044`:** `w041` `85.6% → 95.1%` (`+9.5` pts, bleed `−1.26` pts `[-4.6, +5.2]`); `w044` `73.4% → 94.7%` (`+21.3` pts, bleed `+0.56` pts `[-3.3, +4.2]`). Combined: **`+15.4` pts mean (`89.1%` retention of `s2`)**, **−76% non-ink FPR@80% recall** across all 5 wraps (`33.3% → 8.1%`), and **`−0.35` pts frozen test bleed** (all pre-registered gates passed).
-   - **Physical law:** Keep half-reach **`8·dz ≤ 0.50 × wrap_spacing`** (`dz = min(6.48 µm, S / 16.2)`). Crossing `0.50 × S` caused a **5.6× jump** in 5-wrap pooled bleed (`+0.41 → +2.31` pts).
+   - **Frozen test on test `w041` & `w044`:** `w041` `85.6% → 95.1%` (`+9.5` pts, bleed `−1.26` pts `[-4.6, +5.2]`); `w044` `73.4% → 94.7%` (`+21.3` pts, bleed `+0.56` pts `[-3.3, +4.2]`). Combined: **`+15.4` pts mean (`89.1%` retention of `s2`)**, **−76% non-ink FPR@80% recall** across all 5 wraps (`33.3% → 8.1%`), and **`−0.35` pts frozen test bleed** (all pre-registered gates passed).
+   - **Working hypothesis for this test** Keep half-reach **`8·dz ≤ 0.50 × wrap_spacing`** (`dz = min(6.48 µm, S / 16.2)`). Crossing `0.50 × S` caused a **5.6× jump** in 5-wrap pooled bleed (`+0.41 → +2.31` pts).
 2. **Reader bleed asymmetry & zero-compute reweighting:**
    - At `dz = 5.20 µm`, `reader-v4` drove **5.7× more cross-sheet bleed** (`+1.32` pts) than `reader-v3` (`+0.23` pts).
    - Shifting the frozen blend from `0.55/0.45` to **`0.65 v3 + 0.35 v4`** improved `5/5` wraps (`+0.66` pts mean, `5/5` 95% CIs > 0) while preserving 35% `v4` diversity for human-labeled papyrus (important because `PHerc0139` reference labels are model-derived).
